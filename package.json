@@ -134,6 +134,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@types/he": "^1.2.3",
     "@types/node": "^22.20.8",
+    "evalvcr": "^0.6.0",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
   },
